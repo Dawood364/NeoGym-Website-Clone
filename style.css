@@ -1,0 +1,272 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Poppins, sans-serif;
+}
+
+.main {
+    position: sticky;
+    background-image: url(images/hero-bg.jpg);
+    height: 80vh;
+    width: 99vw;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+nav {
+    position: relative;
+    top: 20px;
+    height: 5vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 30px;
+    padding-right: 50px;
+
+
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+}
+
+nav ul li {
+    list-style-type: none;
+    color: white;
+    font-weight: 300;
+}
+
+.txt1 {
+    font-weight: 700;
+    font-size: 24px;
+}
+
+.container1 {
+    /* background-color: yellow; */
+    height: 40vh;
+    position: relative;
+    top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+}
+
+.box1 {
+
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    /* background-color: aquamarine; */
+    height: 30vh;
+    width: 60vw;
+    gap: 8px;
+}
+
+.txt2 {
+
+    font-weight: 800;
+    font-size: 1.9rem;
+}
+
+.txt3 {
+    font-weight: 800;
+    font-size: 1.9rem;
+}
+
+.txt4 {
+
+    font-weight: 700;
+    font-size: 3.5rem;
+}
+
+.para {
+    text-align: center;
+    line-height: 1.5;
+    font-weight: 400;
+    font-size: 1rem;
+    margin-top: 20px;
+}
+
+.button1 {
+    color: white;
+    padding: 12px 55px;
+    background-color: transparent;
+    margin-top: 50px;
+    border: 1px solid white;
+    font-weight: 400;
+}
+
+.button1:hover {
+    background-color: white;
+    color: black;
+
+}
+
+li:hover {
+    text-decoration: red 3px underline;
+}
+
+section {
+    position: relative;
+    top: 260px;
+    background-image: url(images/us-bg.jpg);
+    height: 70vh;
+    width: 99vw;
+    background-attachment: fixed;
+
+
+}
+
+.container3 {
+    /* background-color: aquamarine; */
+    height: 50vh;
+    width: 99vw;
+
+
+}
+
+.box2 {
+    position: relative;
+    top: 50px;
+    color: white;
+    height: 20vh;
+    width: 99vw;
+    /* background-color: red; */
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 24px;
+}
+.sred{
+    text-decoration: 5px red underline;
+}
+
+.container4 {
+    /* background-color: aquamarine; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+    line-height: 1.5;
+    position: relative;
+    bottom: 150px;
+
+}
+
+.box3 {
+    color: white;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+}
+
+.container7 {
+    background-image: url(images/healthy-bg.jpg);
+    height: 70vh;
+    width: 99vw;
+    position: relative;
+    bottom: 33px;
+    background-attachment: fixed;
+}
+
+.container10 {
+    position: relative;
+    top: 90px;
+}
+
+.para2 {
+    line-height: 1.6;
+}
+
+.container8 {
+    background-image: url(images/trainer-bg.jpg);
+    height: 120vh;
+    width: 99vw;
+    background-attachment: fixed;
+    position: relative;
+    bottom: 33px;
+}
+.sred2{
+ 
+    text-decoration: 5px red underline;
+}
+
+.imeg1 {
+    border-radius: 10px;
+    width: 100%
+}
+
+.plz {
+    position: relative;
+    bottom: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 8vh;
+    width: 18vw;
+    background-color: white;
+    border-radius: 50px;
+}
+
+.container11 {
+    background-color: #27223f;
+    height: 93vh;
+    width: 99vw;
+    background-attachment: fixed;
+}
+
+.boxnm {
+    /* background-color: blue; */
+    height: 80vh;
+    width: 40vw;
+    left: 760px;
+    bottom: 620px;
+    position: relative;
+}
+.sred3{
+    text-decoration: 5px red underline;
+}
+
+#in1 {
+    margin: 5px;
+    padding: 14px 140px;
+}
+
+.inputs {
+    margin-top: 20px;
+    display: flex;
+    align-items: end;
+    justify-content: flex-start;
+
+}
+
+.boxnm h1 {
+    color: white;
+}
+
+#textn {
+    padding: 44px 152px;
+}
+
+.textrea {
+    margin-top: 20px;
+}
+
+.buttonset {
+    position: relative;
+    left: 300px;
+    background-color: red;
+}
+.imegse{
+width:270px;
+
+border-radius: 20px;
+}
